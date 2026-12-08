@@ -1,5 +1,5 @@
 # BayeSun
-Lectures from a course on Bayesian analysis with applications to the solar corona given at KULeuven, Belgium, to master students in mathematics in the 2019-20 academic year.
+Lectures from a course on Bayesian analysis with applications to the solar corona given at KULeuven, Belgium, to master students in mathematics during the 2019-20 academic year.
 
 Outline
 
